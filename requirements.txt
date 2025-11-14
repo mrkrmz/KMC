@@ -9,5 +9,6 @@ scikit-learn
 shap
 joblib
 scipy
-setuptool
+setuptools
+
 
