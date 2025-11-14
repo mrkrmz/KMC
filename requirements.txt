@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+IPython
+streamlit
+ydata_profiling
+sklearn
+shap
+joblib
+scipy
