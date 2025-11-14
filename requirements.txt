@@ -5,7 +5,7 @@ seaborn
 IPython
 streamlit
 ydata_profiling
-sklearn
+scikit-learn
 shap
 joblib
 scipy
